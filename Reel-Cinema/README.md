@@ -1,5 +1,7 @@
 # Reel Cinema 2
 
+**[Start here for the codebase guide](ARCHITECTURE.md)** · Architecture diagram, screen and file map, booking walkthrough, storage, API actions and testing guidance for developers and AI assistants.
+
 [Download the signed Android APK](web/Reel.apk?raw=true) · [SHA-256 checksum](SHA256SUMS) · [Launch animation](web/Launch.gif)
 
 The APK targets Android 8.0 or newer. Its signature was verified. Emulator system failures prevented a full launch test. The native iOS project requires a signed build on macOS.
